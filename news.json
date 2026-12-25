@@ -1,6 +1,6 @@
 {
 "v": 1,
-"checked": "2026-12-23T23:37Z",
+"checked": "2026-12-25T06:25Z",
 "items": [
 {
 "date": "2026-12-23",
@@ -56,6 +56,23 @@
 }
 },
 {
+"date": "2026-12-21",
+"tags": [
+"ga"
+],
+"src": "FLYER",
+"lang": "en",
+"url": "https://flyer.co.uk/vans-first-high-wing-aircraft-delayed-again/",
+"pt": {
+"t": "Van’s volta a adiar o RV-15, o seu primeiro avião de asa alta",
+"s": "Os kits da fuselagem só devem começar a ser entregues em maio de 2027, ou mais tarde, porque os ensaios estruturais estão a demorar mais do que o previsto. O preço do kit sobe de 20 000 para 30 000 dólares."
+},
+"en": {
+"t": "RV-15 pushed back: Van’s now says May 2027 at the earliest",
+"s": "Structural testing is taking longer than planned, so fuselage kits for the company’s first high-wing aircraft won’t ship before May 2027. The kit price goes up from $20,000 to $30,000."
+}
+},
+{
 "date": "2026-12-20",
 "tags": [
 "ga",
@@ -108,6 +125,24 @@
 "en": {
 "t": "Accident off Galicia: recovery complete, investigation next",
 "s": "The Tecnam P2006T that left Vilar de Luz on 6 December has been lifted from the sea off Oia. All three people on board, all Portuguese, died. Spain and Portugal will investigate the causes together, with the Portuguese body GPIAAF."
+}
+},
+{
+"date": "2026-12-14",
+"tags": [
+"ga",
+"safety"
+],
+"src": "FLYER",
+"lang": "en",
+"url": "https://flyer.co.uk/easa-clears-way-for-grounded-elixir-aircraft-to-return-to-flight/",
+"pt": {
+"t": "EASA define condições para os aviões Elixir voltarem a voar",
+"s": "A frota do biplace francês estava imobilizada desde um acidente mortal em Rochefort, a 1 de outubro. A diretiva abrange 61 aviões e exige uma inspeção e alterações nas asas, nos flaps e no leme de profundidade. A investigação continua."
+},
+"en": {
+"t": "EASA sets the conditions for Elixir aircraft to fly again",
+"s": "The French two-seaters had been grounded since a fatal accident at Rochefort on 1 October. The directive covers 61 aircraft and requires an inspection plus changes to the wings, flaps and elevator. The investigation continues."
 }
 },
 {

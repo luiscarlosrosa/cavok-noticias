@@ -1,7 +1,25 @@
 {
 "v": 1,
-"checked": "2026-12-25T06:25Z",
+"checked": "2026-12-27T06:25Z",
 "items": [
+{
+"date": "2026-12-26",
+"tags": [
+"ga",
+"safety"
+],
+"src": "General Aviation News",
+"lang": "en",
+"url": "https://generalaviationnews.com/2026/12/26/multi-engine-check-ride-ends-in-gear-up-landing/",
+"pt": {
+"t": "EUA: exame de voo num bimotor acaba em aterragem sem trem",
+"s": "Durante uma falha de motor simulada num Beech B95A, o piloto não baixou o trem e o examinador não corrigiu a tempo. O avião ficou com danos graves. O alarme do trem funcionava, mas nenhum dos dois se lembra de o ouvir."
+},
+"en": {
+"t": "US: forgotten landing gear cuts short a twin-engine flight test",
+"s": "While simulating an engine failure in a Beech B95A, the pilot didn’t lower the gear and the examiner didn’t step in. The aircraft was substantially damaged. The gear warning worked, but neither of them remembers hearing it."
+}
+},
 {
 "date": "2026-12-23",
 "tags": [

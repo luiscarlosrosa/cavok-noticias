@@ -1,6 +1,6 @@
 {
 "v": 1,
-"checked": "2026-12-27T06:25Z",
+"checked": "2026-12-28T06:25Z",
 "items": [
 {
 "date": "2026-12-26",
@@ -106,6 +106,24 @@
 "en": {
 "t": "EASA’s new safety magazine focuses on winter flying",
 "s": "The second issue of The Hangar Conversation, which is free, covers carbon monoxide in the cabin, preparing the aircraft in the cold and pilots’ mental health. EASA recommends a CO detector with an audible alarm."
+}
+},
+{
+"date": "2026-12-19",
+"tags": [
+"pt",
+"ga"
+],
+"src": "Estação Diária",
+"lang": "pt",
+"url": "https://estacaodiariajornal.sapo.pt/viseu-fabrica-de-aeronaves-para-o-aerodromo-num-investimento-de-165-me/",
+"pt": {
+"t": "Aeródromo de Viseu deve receber uma fábrica de aviões ligeiros",
+"s": "O grupo Texas Aircraft, com a empresa Converteritmo, quer montar ali aviões desportivos ligeiros (LSA). O investimento previsto é de 16,5 milhões de euros e deve criar cerca de 35 empregos. Faltam ainda licenças e certificações."
+},
+"en": {
+"t": "Viseu aerodrome set to get a light aircraft factory",
+"s": "The Texas Aircraft group and the company Converteritmo want to assemble light sport aircraft (LSA) there. The planned investment is €16.5 million, with about 35 jobs. Licences and certification are still needed."
 }
 },
 {

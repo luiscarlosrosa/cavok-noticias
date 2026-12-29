@@ -1,7 +1,24 @@
 {
 "v": 1,
-"checked": "2026-12-28T06:25Z",
+"checked": "2026-12-29T06:25Z",
 "items": [
+{
+"date": "2026-12-27",
+"tags": [
+"ga"
+],
+"src": "Flying in Ireland",
+"lang": "en",
+"url": "https://flyinginireland.com/2026/12/new-heat-map-shows-where-ireland-really-flies/",
+"pt": {
+"t": "Irlanda: mapa da SafeSky mostra onde mais se voou em 2026",
+"s": "O mapa interativo junta os voos partilhados na rede SafeSky durante o ano. Na Irlanda, a zona do aeródromo de Benfield é a que mais se destaca. Só conta quem usou a aplicação ou outras ligadas a ela, por isso há zonas com tráfego que não aparece."
+},
+"en": {
+"t": "Ireland: SafeSky map reveals the busiest light aviation spots of 2026",
+"s": "The interactive map brings together flights shared on the SafeSky network during the year. In Ireland, the area around Benfield Airfield stands out most. It only counts pilots using the app or its partner apps, so some traffic is missing."
+}
+},
 {
 "date": "2026-12-26",
 "tags": [

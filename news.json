@@ -1,7 +1,25 @@
 {
 "v": 1,
-"checked": "2026-12-29T06:25Z",
+"checked": "2026-12-30T06:25Z",
 "items": [
+{
+"date": "2026-12-29",
+"tags": [
+"ga",
+"safety"
+],
+"src": "General Aviation News",
+"lang": "en",
+"url": "https://generalaviationnews.com/2026/12/29/deltahawk-diesel-runs-15-minutes-without-coolant/",
+"pt": {
+"t": "Motor diesel da DeltaHawk aguenta 15 minutos sem refrigerante",
+"s": "O fabricante americano esvaziou o líquido de refrigeração do seu motor de 180 cv num ensaio em terra. Segundo a empresa, manteve a potência de cruzeiro durante 15 minutos, com uma perda ligeira. O ensaio não foi feito em voo."
+},
+"en": {
+"t": "DeltaHawk drains its diesel’s coolant and keeps it at cruise power",
+"s": "The US maker emptied the coolant from its 180 hp aircraft engine in a ground test. The company says it held cruise power for 15 minutes with only a slight loss. The test was not done in flight."
+}
+},
 {
 "date": "2026-12-27",
 "tags": [

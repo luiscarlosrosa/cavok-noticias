@@ -1,7 +1,25 @@
 {
 "v": 1,
-"checked": "2026-12-30T06:25Z",
+"checked": "2026-12-31T06:25Z",
 "items": [
+{
+"date": "2026-12-30",
+"tags": [
+"ul",
+"safety"
+],
+"src": "FFPLUM",
+"lang": "fr",
+"url": "https://ffplum.fr/en/actualites/2026/securite-wt9-dynamic-rappel-concernant-le-verrouillage-de-la-verriere",
+"pt": {
+"t": "WT9 Dynamic: confirmar a canópia trancada antes de cada descolagem",
+"s": "A federação francesa de ultraleves deixa o aviso depois de um relatório do BEA sobre acidentes com este modelo. Preparou um resumo de boas práticas para fechar, trancar e manter a canópia, que não substitui o manual de voo."
+},
+"en": {
+"t": "WT9 Dynamic: check the canopy is locked before every take-off",
+"s": "The French microlight federation issued the reminder after a BEA report on accidents with this type. It has prepared a summary of good practice for closing, locking and maintaining the canopy, which does not replace the flight manual."
+}
+},
 {
 "date": "2026-12-29",
 "tags": [
